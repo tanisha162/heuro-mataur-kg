@@ -1,27 +1,784 @@
 {
-  "status": "estimated_deterministic_fallback",
-  "reason": "HTTPError: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter",
-  "study_point": {
-    "latitude": 29.137756,
-    "longitude": 77.71622
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.7 375dc00a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-14T11:31:23Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
-  "radius_m": 3000,
-  "requested_features": [
-    {
-      "name": "NH-58 / NH-334",
-      "status": "reference_only"
-    },
-    {
-      "name": "Daurala Railway Station (DRLA)",
-      "status": "reference_only"
-    },
-    {
-      "name": "Mataur Canal / Daurala Distributary",
-      "status": "reference_only"
-    }
-  ],
-  "provenance": {
-    "coordinates": "pre_verified_brief",
-    "geometry_status": "point_only_no_claimed_feature_geometry"
+  "elements": [
+
+{
+  "type": "node",
+  "id": 6125521634,
+  "lat": 29.1239388,
+  "lon": 77.7076510,
+  "tags": {
+    "internet_access": "no",
+    "name": "Daurala",
+    "name:hi": "दौराला",
+    "network": "IR",
+    "operator": "NR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "DRLA",
+    "train": "yes",
+    "wikidata": "Q31292931"
   }
+},
+{
+  "type": "way",
+  "id": 105776126,
+  "center": {
+    "lat": 29.1210505,
+    "lon": 77.7125384
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "motorroad": "no",
+    "oneway": "yes",
+    "ref": "NH334",
+    "ref:old": "NH58",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 105776127,
+  "center": {
+    "lat": 29.1184867,
+    "lon": 77.7124915
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "motorroad": "no",
+    "oneway": "yes",
+    "ref": "NH334",
+    "ref:old": "NH58",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 105776147,
+  "center": {
+    "lat": 29.0996696,
+    "lon": 77.7110487
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "motorroad": "no",
+    "oneway": "yes",
+    "ref": "NH334",
+    "ref:old": "NH58",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 105776149,
+  "center": {
+    "lat": 29.1210443,
+    "lon": 77.7126392
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "motorroad": "no",
+    "oneway": "yes",
+    "ref": "NH334",
+    "ref:old": "NH58",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 105776161,
+  "center": {
+    "lat": 29.1600656,
+    "lon": 77.7169417
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "motorroad": "no",
+    "oneway": "yes",
+    "ref": "NH334",
+    "ref:old": "NH58",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 105776163,
+  "center": {
+    "lat": 29.1571822,
+    "lon": 77.7159595
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "70",
+    "maxspeed:hgv": "60",
+    "motorroad": "no",
+    "oneway": "yes",
+    "ref": "NH334",
+    "ref:old": "NH58",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 166502317,
+  "center": {
+    "lat": 29.1275034,
+    "lon": 77.7067701
+  },
+  "tags": {
+    "railway": "rail",
+    "service": "spur"
+  }
+},
+{
+  "type": "way",
+  "id": 328702919,
+  "center": {
+    "lat": 29.0461677,
+    "lon": 77.7670589
+  },
+  "tags": {
+    "name": "Kali Nadi",
+    "waterway": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 511116623,
+  "center": {
+    "lat": 29.0898128,
+    "lon": 77.7105178
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Meerut Bypass",
+    "oneway": "yes",
+    "ref": "NH334",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 659285628,
+  "center": {
+    "lat": 29.1164270,
+    "lon": 77.7066376
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 987504712,
+  "center": {
+    "lat": 29.1701441,
+    "lon": 77.7033244
+  },
+  "tags": {
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1307307560,
+  "center": {
+    "lat": 29.2201107,
+    "lon": 77.7246062
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1317579098,
+  "center": {
+    "lat": 29.1247971,
+    "lon": 77.6923073
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1317579099,
+  "center": {
+    "lat": 29.1267443,
+    "lon": 77.6952282
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1317579111,
+  "center": {
+    "lat": 29.1162737,
+    "lon": 77.7065478
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1344132601,
+  "center": {
+    "lat": 29.1388453,
+    "lon": 77.6950657
+  },
+  "tags": {
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1344132602,
+  "center": {
+    "lat": 29.1573099,
+    "lon": 77.6955042
+  },
+  "tags": {
+    "layer": "-1",
+    "tunnel": "culvert",
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1469763330,
+  "center": {
+    "lat": 29.1656888,
+    "lon": 77.7136412
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "service": "siding",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1469763332,
+  "center": {
+    "lat": 29.1562255,
+    "lon": 77.7121838
+  },
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "service": "yard",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1469763333,
+  "center": {
+    "lat": 29.1550213,
+    "lon": 77.7119851
+  },
+  "tags": {
+    "covered": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "service": "yard",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016072,
+  "center": {
+    "lat": 29.1294727,
+    "lon": 77.6984498
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016073,
+  "center": {
+    "lat": 29.1449486,
+    "lon": 77.7102259
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016074,
+  "center": {
+    "lat": 29.1441234,
+    "lon": 77.7097361
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016075,
+  "center": {
+    "lat": 29.1431553,
+    "lon": 77.7090801
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016076,
+  "center": {
+    "lat": 29.1421530,
+    "lon": 77.7083991
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016077,
+  "center": {
+    "lat": 29.1426423,
+    "lon": 77.7081652
+  },
+  "tags": {
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016078,
+  "center": {
+    "lat": 29.1411883,
+    "lon": 77.7077391
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016079,
+  "center": {
+    "lat": 29.1402461,
+    "lon": 77.7070966
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016080,
+  "center": {
+    "lat": 29.1387562,
+    "lon": 77.7060856
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016081,
+  "center": {
+    "lat": 29.1370313,
+    "lon": 77.7049162
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016082,
+  "center": {
+    "lat": 29.1381507,
+    "lon": 77.7050445
+  },
+  "tags": {
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016088,
+  "center": {
+    "lat": 29.1352562,
+    "lon": 77.7037054
+  },
+  "tags": {
+    "intermittent": "yes",
+    "layer": "0",
+    "tunnel": "culvert",
+    "waterway": "drain"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016089,
+  "center": {
+    "lat": 29.1353230,
+    "lon": 77.7035746
+  },
+  "tags": {
+    "intermittent": "yes",
+    "waterway": "drain"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016090,
+  "center": {
+    "lat": 29.1351941,
+    "lon": 77.7038267
+  },
+  "tags": {
+    "intermittent": "yes",
+    "waterway": "drain"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016091,
+  "center": {
+    "lat": 29.1344621,
+    "lon": 77.7031596
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "electrified": "contact_line",
+    "embankment": "yes",
+    "frequency": "50",
+    "gauge": "1676",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016092,
+  "center": {
+    "lat": 29.1321403,
+    "lon": 77.7015670
+  },
+  "tags": {
+    "alt_name": "Eastern DFC",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1676",
+    "layer": "1",
+    "name": "Eastern Dedicated Freight Corridor",
+    "opening_date": "2023-08",
+    "operator": "DFCCIL",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "ref": "EDFC",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016093,
+  "center": {
+    "lat": 29.1312100,
+    "lon": 77.7008334
+  },
+  "tags": {
+    "intermittent": "yes",
+    "layer": "0",
+    "tunnel": "culvert",
+    "waterway": "drain"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016094,
+  "center": {
+    "lat": 29.1312704,
+    "lon": 77.7007375
+  },
+  "tags": {
+    "intermittent": "yes",
+    "waterway": "drain"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016095,
+  "center": {
+    "lat": 29.1311561,
+    "lon": 77.7009199
+  },
+  "tags": {
+    "intermittent": "yes",
+    "waterway": "drain"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016096,
+  "center": {
+    "lat": 29.1272697,
+    "lon": 77.6974740
+  },
+  "tags": {
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016097,
+  "center": {
+    "lat": 29.1281284,
+    "lon": 77.6959021
+  },
+  "tags": {
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "way",
+  "id": 1470016098,
+  "center": {
+    "lat": 29.1276212,
+    "lon": 77.6965325
+  },
+  "tags": {
+    "layer": "-1",
+    "tunnel": "culvert",
+    "waterway": "ditch"
+  }
+},
+{
+  "type": "relation",
+  "id": 13679486,
+  "center": {
+    "lat": 28.0858690,
+    "lon": 78.8648305
+  },
+  "tags": {
+    "destination": "Ganga",
+    "name": "Kali Nadi",
+    "type": "waterway",
+    "waterway": "river"
+  }
+}
+
+  ]
 }

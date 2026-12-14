@@ -3,26 +3,262 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://heuro.example/data/mataur/infrastructure/0> a :ReferenceFeature ;
-    :latitude 29.137756 ;
-    :longitude 77.71622 ;
-    :name "NH-58 / NH-334" ;
+<https://heuro.example/data/mataur/infrastructure/0> a :RailwayStation ;
+    :latitude 29.1239388 ;
+    :longitude 77.707651 ;
+    :name "Daurala" ;
     :nearVillage <https://heuro.example/data/mataur/village/118661> ;
-    :provenanceStatus "estimated" .
+    :provenanceStatus "verified" ;
+    :ref "DRLA" .
 
-<https://heuro.example/data/mataur/infrastructure/1> a :ReferenceFeature ;
-    :latitude 29.137756 ;
-    :longitude 77.71622 ;
-    :name "Daurala Railway Station (DRLA)" ;
+<https://heuro.example/data/mataur/infrastructure/1> a :Road ;
+    :latitude 29.1210505 ;
+    :longitude 77.7125384 ;
     :nearVillage <https://heuro.example/data/mataur/village/118661> ;
-    :provenanceStatus "estimated" .
+    :provenanceStatus "verified" ;
+    :ref "NH334" .
 
-<https://heuro.example/data/mataur/infrastructure/2> a :ReferenceFeature ;
-    :latitude 29.137756 ;
-    :longitude 77.71622 ;
-    :name "Mataur Canal / Daurala Distributary" ;
+<https://heuro.example/data/mataur/infrastructure/10> a :RailwayLine ;
+    :latitude 29.1162737 ;
+    :longitude 77.7065478 ;
     :nearVillage <https://heuro.example/data/mataur/village/118661> ;
-    :provenanceStatus "estimated" .
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/11> a :Waterway ;
+    :latitude 29.1388453 ;
+    :longitude 77.6950657 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/12> a :Waterway ;
+    :latitude 29.1573099 ;
+    :longitude 77.6955042 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/13> a :RailwayLine ;
+    :latitude 29.1562255 ;
+    :longitude 77.7121838 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/14> a :RailwayLine ;
+    :latitude 29.1550213 ;
+    :longitude 77.7119851 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/15> a :RailwayLine ;
+    :latitude 29.1294727 ;
+    :longitude 77.6984498 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/16> a :RailwayLine ;
+    :latitude 29.1449486 ;
+    :longitude 77.7102259 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/17> a :RailwayLine ;
+    :latitude 29.1441234 ;
+    :longitude 77.7097361 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/18> a :RailwayLine ;
+    :latitude 29.1431553 ;
+    :longitude 77.7090801 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/19> a :RailwayLine ;
+    :latitude 29.142153 ;
+    :longitude 77.7083991 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/2> a :Road ;
+    :latitude 29.1184867 ;
+    :longitude 77.7124915 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "NH334" .
+
+<https://heuro.example/data/mataur/infrastructure/20> a :Waterway ;
+    :latitude 29.1426423 ;
+    :longitude 77.7081652 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/21> a :RailwayLine ;
+    :latitude 29.1411883 ;
+    :longitude 77.7077391 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/22> a :RailwayLine ;
+    :latitude 29.1402461 ;
+    :longitude 77.7070966 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/23> a :RailwayLine ;
+    :latitude 29.1387562 ;
+    :longitude 77.7060856 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/24> a :RailwayLine ;
+    :latitude 29.1370313 ;
+    :longitude 77.7049162 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/25> a :Waterway ;
+    :latitude 29.1381507 ;
+    :longitude 77.7050445 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/26> a :Waterway ;
+    :latitude 29.1352562 ;
+    :longitude 77.7037054 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/27> a :Waterway ;
+    :latitude 29.135323 ;
+    :longitude 77.7035746 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/28> a :Waterway ;
+    :latitude 29.1351941 ;
+    :longitude 77.7038267 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/29> a :RailwayLine ;
+    :latitude 29.1344621 ;
+    :longitude 77.7031596 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/3> a :Road ;
+    :latitude 29.1210443 ;
+    :longitude 77.7126392 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "NH334" .
+
+<https://heuro.example/data/mataur/infrastructure/30> a :RailwayLine ;
+    :latitude 29.1321403 ;
+    :longitude 77.701567 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/31> a :Waterway ;
+    :latitude 29.13121 ;
+    :longitude 77.7008334 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/32> a :Waterway ;
+    :latitude 29.1312704 ;
+    :longitude 77.7007375 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/33> a :Waterway ;
+    :latitude 29.1311561 ;
+    :longitude 77.7009199 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/34> a :Waterway ;
+    :latitude 29.1272697 ;
+    :longitude 77.697474 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/35> a :Waterway ;
+    :latitude 29.1281284 ;
+    :longitude 77.6959021 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/36> a :Waterway ;
+    :latitude 29.1276212 ;
+    :longitude 77.6965325 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/4> a :Road ;
+    :latitude 29.1600656 ;
+    :longitude 77.7169417 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "NH334" .
+
+<https://heuro.example/data/mataur/infrastructure/5> a :Road ;
+    :latitude 29.1571822 ;
+    :longitude 77.7159595 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "NH334" .
+
+<https://heuro.example/data/mataur/infrastructure/6> a :RailwayLine ;
+    :latitude 29.1275034 ;
+    :longitude 77.7067701 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/7> a :RailwayLine ;
+    :latitude 29.116427 ;
+    :longitude 77.7066376 ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/infrastructure/8> a :RailwayLine ;
+    :latitude 29.1247971 ;
+    :longitude 77.6923073 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
+
+<https://heuro.example/data/mataur/infrastructure/9> a :RailwayLine ;
+    :latitude 29.1267443 ;
+    :longitude 77.6952282 ;
+    :name "Eastern Dedicated Freight Corridor" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "verified" ;
+    :ref "EDFC" .
 
 <https://heuro.example/data/mataur/parcel/798> a :Parcel ;
     :area 0.025 ;
@@ -58,9 +294,9 @@
 
 <https://heuro.example/data/mataur/provenance/1> a :ProvenanceRecord ;
     :dataset "openstreetmap_overpass" ;
-    :provenanceStatus "estimated_deterministic_fallback" ;
+    :provenanceStatus "verified" ;
     :rawFile "overpass_mataur_raw.json" ;
-    :sourceUrl "https://overpass-api.de/api/interpreter" .
+    :sourceUrl "https://overpass.openstreetmap.fr/api/interpreter" .
 
 <https://heuro.example/data/mataur/provenance/2> a :ProvenanceRecord ;
     :dataset "up_bhulekh_geodashboard" ;
@@ -327,14 +563,6 @@
     :solarRadiationWm2 15.12 ;
     :temperature2mC 22.47 .
 
-:RailwayLine rdfs:subClassOf :Infrastructure .
-
-:RailwayStation rdfs:subClassOf :Infrastructure .
-
-:Road rdfs:subClassOf :Infrastructure .
-
-:Waterway rdfs:subClassOf :Infrastructure .
-
 :area a owl:DatatypeProperty ;
     rdfs:domain :Parcel ;
     rdfs:range xsd:decimal .
@@ -499,7 +727,11 @@
     :ownerName "रण सिहं" ;
     :provenanceStatus "verified" .
 
+:RailwayStation rdfs:subClassOf :Infrastructure .
+
 :Infrastructure a owl:Class .
+
+:Road rdfs:subClassOf :Infrastructure .
 
 :Village a owl:Class .
 
@@ -507,7 +739,13 @@
 
 :Parcel a owl:Class .
 
+:Waterway rdfs:subClassOf :Infrastructure .
+
 :Landholder a owl:Class .
+
+:RailwayLine rdfs:subClassOf :Infrastructure .
+
+:WeatherObservation a owl:Class .
 
 <https://heuro.example/data/mataur/village/118661> a :Village ;
     :latitude 29.137756 ;
@@ -517,6 +755,4 @@
     :nameDevanagari "मटौर" ;
     :provenanceStatus "verified" ;
     :recordedAreaHectares 489.94 .
-
-:WeatherObservation a owl:Class .
 

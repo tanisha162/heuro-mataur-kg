@@ -41,6 +41,7 @@ def normalize_weather(payload):
 def classify_overpass_element(element):
     tags = element.get("tags", {})
     element_type = element.get("type")
+    road_identifier = f"{tags.get('ref', '')} {tags.get('name', '')}"
     if element_type == "node" and tags.get("railway") == "station":
         return "RailwayStation"
     if element_type == "way" and tags.get("railway") == "station":
@@ -52,7 +53,7 @@ def classify_overpass_element(element):
     if (
         element_type == "way"
         and tags.get("highway")
-        and re.search(r"NH[- ]?(58|334)", tags.get("ref", ""), re.IGNORECASE)
+        and re.search(r"NH[- ]?(58|334)", road_identifier, re.IGNORECASE)
     ):
         return "Road"
     return None
@@ -138,6 +139,7 @@ def write_json(name, payload):
 def main():
     power = load_json("nasa_power_mataur_raw.json", {})
     overpass = load_json("overpass_mataur_raw.json", {})
+    fetch_manifest = load_json("fetch_manifest.json", {})
     bhulekh = load_json("bhulekh_798_raw.json", {})
     eo = load_json("eo_reference.json", {})
 
@@ -171,6 +173,10 @@ def main():
     }
     weather = normalize_weather(power)
     infrastructure = normalize_overpass(overpass)
+    overpass_source_url = (
+        fetch_manifest.get("overpass", {}).get("url")
+        or "https://overpass-api.de/api/interpreter"
+    )
 
     provenance = [
         {
@@ -181,7 +187,7 @@ def main():
         },
         {
             "dataset": "openstreetmap_overpass",
-            "source_url": "https://overpass-api.de/api/interpreter",
+            "source_url": overpass_source_url,
             "raw_file": "overpass_mataur_raw.json",
             "status": overpass_status(overpass),
         },

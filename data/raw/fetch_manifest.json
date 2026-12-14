@@ -4,7 +4,9 @@
     "path": "C:\\Users\\Dell\\OneDrive\\Desktop\\h\\heuro-mataur-kg\\data\\raw\\nasa_power_mataur_raw.json"
   },
   "overpass": {
-    "status": "estimated_deterministic_fallback",
+    "status": "verified_live_api",
+    "url": "https://overpass.openstreetmap.fr/api/interpreter",
+    "element_count": 44,
     "path": "C:\\Users\\Dell\\OneDrive\\Desktop\\h\\heuro-mataur-kg\\data\\raw\\overpass_mataur_raw.json"
   },
   "bhulekh": "C:\\Users\\Dell\\OneDrive\\Desktop\\h\\heuro-mataur-kg\\data\\raw\\bhulekh_798_raw.json",

@@ -40,10 +40,14 @@ python scripts\04_build_kg.py
 python scripts\05_answer_queries.py all
 ```
 
-NASA POWER values are fetched live and preserved as raw JSON. Overpass returned HTTP
-502 for the current run, so infrastructure is explicitly represented by the
-deterministic, point-only fallback in `data/raw/overpass_mataur_raw.json`; rerunning
-the fetch script retries Overpass. The UP Bhulekh record is labeled an uncertified
+NASA POWER values are fetched live and preserved as raw JSON. The current Overpass
+query succeeded through a public mirror and returned 44 raw OSM elements; normalization
+retained 37 in-radius road, station, railway-line, and waterway representative points.
+The response includes Daurala station (DRLA) and NH334 segments. Its waterways are
+tagged as ditches or drains; no named Mataur Canal feature was returned, so none is
+asserted. The fetch script tries multiple Overpass endpoints and uses the explicitly
+labeled deterministic fallback only if all are unavailable. OSM data © OpenStreetMap
+contributors, available under the ODbL. The UP Bhulekh record is labeled an uncertified
 public copy. Sixteen recorded account-holder names are modeled separately;
 parent/guardian names, addresses, caste, age, Aadhaar, and PAN details are not copied.
 

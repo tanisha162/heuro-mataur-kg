@@ -94,16 +94,152 @@
       <data key="d1">Landholder</data>
     </node>
     <node id="https://heuro.example/data/mataur/infrastructure/0">
-      <data key="d0">NH-58 / NH-334</data>
-      <data key="d1">ReferenceFeature</data>
+      <data key="d0">Daurala</data>
+      <data key="d1">RailwayStation</data>
     </node>
     <node id="https://heuro.example/data/mataur/infrastructure/1">
-      <data key="d0">Daurala Railway Station (DRLA)</data>
-      <data key="d1">ReferenceFeature</data>
+      <data key="d0">Road</data>
+      <data key="d1">Road</data>
     </node>
     <node id="https://heuro.example/data/mataur/infrastructure/2">
-      <data key="d0">Mataur Canal / Daurala Distributary</data>
-      <data key="d1">ReferenceFeature</data>
+      <data key="d0">Road</data>
+      <data key="d1">Road</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/3">
+      <data key="d0">Road</data>
+      <data key="d1">Road</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/4">
+      <data key="d0">Road</data>
+      <data key="d1">Road</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/5">
+      <data key="d0">Road</data>
+      <data key="d1">Road</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/6">
+      <data key="d0">RailwayLine</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/7">
+      <data key="d0">RailwayLine</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/8">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/9">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/10">
+      <data key="d0">RailwayLine</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/11">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/12">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/13">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/14">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/15">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/16">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/17">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/18">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/19">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/20">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/21">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/22">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/23">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/24">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/25">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/26">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/27">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/28">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/29">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/30">
+      <data key="d0">Eastern Dedicated Freight Corridor</data>
+      <data key="d1">RailwayLine</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/31">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/32">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/33">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/34">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/35">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/36">
+      <data key="d0">Waterway</data>
+      <data key="d1">Waterway</data>
     </node>
     <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/parcel/798">
       <data key="d3">hasParcel</data>
@@ -115,6 +251,108 @@
       <data key="d3">near</data>
     </edge>
     <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/2">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/3">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/4">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/5">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/6">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/7">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/8">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/9">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/10">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/11">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/12">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/13">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/14">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/15">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/16">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/17">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/18">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/19">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/20">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/21">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/22">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/23">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/24">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/25">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/26">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/27">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/28">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/29">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/30">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/31">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/32">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/33">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/34">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/35">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/36">
       <data key="d3">near</data>
     </edge>
     <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/1">

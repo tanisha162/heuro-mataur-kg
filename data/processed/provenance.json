@@ -7,9 +7,9 @@
   },
   {
     "dataset": "openstreetmap_overpass",
-    "source_url": "https://overpass-api.de/api/interpreter",
+    "source_url": "https://overpass.openstreetmap.fr/api/interpreter",
     "raw_file": "overpass_mataur_raw.json",
-    "status": "estimated_deterministic_fallback"
+    "status": "verified"
   },
   {
     "dataset": "up_bhulekh_geodashboard",
