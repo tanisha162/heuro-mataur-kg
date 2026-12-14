@@ -1,0 +1,26 @@
+[
+  {
+    "name": "NH-58 / NH-334",
+    "type": "ReferenceFeature",
+    "latitude": 29.137756,
+    "longitude": 77.71622,
+    "status": "estimated",
+    "geometry_status": "no_claimed_feature_geometry"
+  },
+  {
+    "name": "Daurala Railway Station (DRLA)",
+    "type": "ReferenceFeature",
+    "latitude": 29.137756,
+    "longitude": 77.71622,
+    "status": "estimated",
+    "geometry_status": "no_claimed_feature_geometry"
+  },
+  {
+    "name": "Mataur Canal / Daurala Distributary",
+    "type": "ReferenceFeature",
+    "latitude": 29.137756,
+    "longitude": 77.71622,
+    "status": "estimated",
+    "geometry_status": "no_claimed_feature_geometry"
+  }
+]

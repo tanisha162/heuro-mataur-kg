@@ -1,0 +1,32 @@
+{
+  "location": {
+    "latitude": 29.137756,
+    "longitude": 77.716220,
+    "declared_centroid": {"latitude": 29.1378, "longitude": 77.7162}
+  },
+  "status": "reference_metadata",
+  "sources": [
+    {
+      "name": "NASA AppEEARS",
+      "url": "https://appeears.earthdatacloud.nasa.gov/",
+      "role": "Earth observation data ordering and extraction service",
+      "ingestion_status": "not_queried",
+      "data_status": "unavailable_without_authenticated_request"
+    },
+    {
+      "name": "NASA GIBS",
+      "url": "https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api",
+      "role": "Global Imagery Browse Services metadata and tile discovery",
+      "ingestion_status": "reference_only",
+      "data_status": "reference_metadata"
+    },
+    {
+      "name": "ISRO Bhuvan",
+      "url": "https://bhuvan.nrsc.gov.in/",
+      "role": "Indian geospatial and Earth-observation reference service",
+      "ingestion_status": "reference_only",
+      "data_status": "reference_metadata"
+    }
+  ]
+}
+

@@ -1,0 +1,219 @@
+[
+  {
+    "date": "2026-10-01",
+    "temperature_2m_c": 25.38,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 19.67,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-02",
+    "temperature_2m_c": 25.49,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 19.52,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-03",
+    "temperature_2m_c": 25.79,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 19.25,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-04",
+    "temperature_2m_c": 25.5,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 19.04,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-05",
+    "temperature_2m_c": 25.65,
+    "precipitation_mm": 0.04,
+    "solar_radiation_wm2": 18.61,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-06",
+    "temperature_2m_c": 25.6,
+    "precipitation_mm": 0.19,
+    "solar_radiation_wm2": 18.08,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-07",
+    "temperature_2m_c": 24.9,
+    "precipitation_mm": 0.46,
+    "solar_radiation_wm2": 17.94,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-08",
+    "temperature_2m_c": 24.55,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 17.72,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-09",
+    "temperature_2m_c": 24.72,
+    "precipitation_mm": 1.62,
+    "solar_radiation_wm2": 15.32,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-10",
+    "temperature_2m_c": 23.5,
+    "precipitation_mm": 0.04,
+    "solar_radiation_wm2": 16.52,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-11",
+    "temperature_2m_c": 23.91,
+    "precipitation_mm": 8.09,
+    "solar_radiation_wm2": 9.29,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-12",
+    "temperature_2m_c": 24.68,
+    "precipitation_mm": 7.22,
+    "solar_radiation_wm2": 17.62,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-13",
+    "temperature_2m_c": 25.25,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 17.66,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-14",
+    "temperature_2m_c": 24.71,
+    "precipitation_mm": 0.13,
+    "solar_radiation_wm2": 17.14,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-15",
+    "temperature_2m_c": 23.51,
+    "precipitation_mm": 8.03,
+    "solar_radiation_wm2": 4.74,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-16",
+    "temperature_2m_c": 22.58,
+    "precipitation_mm": 3.2,
+    "solar_radiation_wm2": 17.18,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-17",
+    "temperature_2m_c": 24.04,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 17.38,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-18",
+    "temperature_2m_c": 23.44,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 17.79,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-19",
+    "temperature_2m_c": 22.92,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 17.64,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-20",
+    "temperature_2m_c": 21.77,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 17.37,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-21",
+    "temperature_2m_c": 22.59,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 16.97,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-22",
+    "temperature_2m_c": 22.64,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 16.89,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-23",
+    "temperature_2m_c": 22.36,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 16.68,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-24",
+    "temperature_2m_c": 22.54,
+    "precipitation_mm": 0.2,
+    "solar_radiation_wm2": 16.33,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-25",
+    "temperature_2m_c": 21.91,
+    "precipitation_mm": 0.15,
+    "solar_radiation_wm2": 16.32,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-26",
+    "temperature_2m_c": 21.39,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 16.57,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-27",
+    "temperature_2m_c": 21.75,
+    "precipitation_mm": 0.0,
+    "solar_radiation_wm2": 16.42,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-28",
+    "temperature_2m_c": 22.52,
+    "precipitation_mm": 0.06,
+    "solar_radiation_wm2": 16.31,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-29",
+    "temperature_2m_c": 20.91,
+    "precipitation_mm": 28.33,
+    "solar_radiation_wm2": 2.91,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-30",
+    "temperature_2m_c": 22.15,
+    "precipitation_mm": 0.88,
+    "solar_radiation_wm2": 3.69,
+    "status": "verified"
+  },
+  {
+    "date": "2026-10-31",
+    "temperature_2m_c": 22.47,
+    "precipitation_mm": 0.12,
+    "solar_radiation_wm2": 15.12,
+    "status": "verified"
+  }
+]

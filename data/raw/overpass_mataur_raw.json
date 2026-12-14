@@ -1,0 +1,27 @@
+{
+  "status": "estimated_deterministic_fallback",
+  "reason": "HTTPError: 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter",
+  "study_point": {
+    "latitude": 29.137756,
+    "longitude": 77.71622
+  },
+  "radius_m": 3000,
+  "requested_features": [
+    {
+      "name": "NH-58 / NH-334",
+      "status": "reference_only"
+    },
+    {
+      "name": "Daurala Railway Station (DRLA)",
+      "status": "reference_only"
+    },
+    {
+      "name": "Mataur Canal / Daurala Distributary",
+      "status": "reference_only"
+    }
+  ],
+  "provenance": {
+    "coordinates": "pre_verified_brief",
+    "geometry_status": "point_only_no_claimed_feature_geometry"
+  }
+}

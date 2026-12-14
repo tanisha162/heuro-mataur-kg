@@ -1,0 +1,12 @@
+{
+  "power": {
+    "status": "verified_live_api",
+    "path": "C:\\Users\\Dell\\OneDrive\\Desktop\\h\\heuro-mataur-kg\\data\\raw\\nasa_power_mataur_raw.json"
+  },
+  "overpass": {
+    "status": "estimated_deterministic_fallback",
+    "path": "C:\\Users\\Dell\\OneDrive\\Desktop\\h\\heuro-mataur-kg\\data\\raw\\overpass_mataur_raw.json"
+  },
+  "bhulekh": "C:\\Users\\Dell\\OneDrive\\Desktop\\h\\heuro-mataur-kg\\data\\raw\\bhulekh_798_raw.json",
+  "eo_reference": "C:\\Users\\Dell\\OneDrive\\Desktop\\h\\heuro-mataur-kg\\data\\raw\\eo_reference.json"
+}

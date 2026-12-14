@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d2" for="node" attr.name="name" attr.type="string" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="https://heuro.example/data/mataur/village/118661">
+      <data key="d0">Mataur</data>
+      <data key="d1">Village</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/parcel/798">
+      <data key="d0">798</data>
+      <data key="d1">Parcel</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/1">
+      <data key="d0">Holder 1</data>
+      <data key="d2">अंकित चौहान</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/2">
+      <data key="d0">Holder 2</data>
+      <data key="d2">अजीत सिंह</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/3">
+      <data key="d0">Holder 3</data>
+      <data key="d2">अवंतिका</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/4">
+      <data key="d0">Holder 4</data>
+      <data key="d2">चौहल सिंह</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/5">
+      <data key="d0">Holder 5</data>
+      <data key="d2">जबर सिहं</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/6">
+      <data key="d0">Holder 6</data>
+      <data key="d2">दीपाक्षी चौहान</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/7">
+      <data key="d0">Holder 7</data>
+      <data key="d2">पुष्पेन्दर</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/8">
+      <data key="d0">Holder 8</data>
+      <data key="d2">भूप सिहं</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/9">
+      <data key="d0">Holder 9</data>
+      <data key="d2">रण सिहं</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/10">
+      <data key="d0">Holder 10</data>
+      <data key="d2">राजीव कुमार</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/11">
+      <data key="d0">Holder 11</data>
+      <data key="d2">विरेन्द्र कुमार चौहान</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/12">
+      <data key="d0">Holder 12</data>
+      <data key="d2">वेदांत</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/13">
+      <data key="d0">Holder 13</data>
+      <data key="d2">श्रीमति अनुराधा चौहान</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/14">
+      <data key="d0">Holder 14</data>
+      <data key="d2">श्रीमति ब्रजबाला</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/15">
+      <data key="d0">Holder 15</data>
+      <data key="d2">श्रीमति शान्ति देवी</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/landholder/798/16">
+      <data key="d0">Holder 16</data>
+      <data key="d2">संजीव चौहान</data>
+      <data key="d1">Landholder</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/0">
+      <data key="d0">NH-58 / NH-334</data>
+      <data key="d1">ReferenceFeature</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/1">
+      <data key="d0">Daurala Railway Station (DRLA)</data>
+      <data key="d1">ReferenceFeature</data>
+    </node>
+    <node id="https://heuro.example/data/mataur/infrastructure/2">
+      <data key="d0">Mataur Canal / Daurala Distributary</data>
+      <data key="d1">ReferenceFeature</data>
+    </node>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/parcel/798">
+      <data key="d3">hasParcel</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/0">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/1">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/village/118661" target="https://heuro.example/data/mataur/infrastructure/2">
+      <data key="d3">near</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/1">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/2">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/3">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/4">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/5">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/6">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/7">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/8">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/9">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/10">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/11">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/12">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/13">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/14">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/15">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+    <edge source="https://heuro.example/data/mataur/parcel/798" target="https://heuro.example/data/mataur/landholder/798/16">
+      <data key="d3">hasRecordedLandholder</data>
+    </edge>
+  </graph>
+</graphml>

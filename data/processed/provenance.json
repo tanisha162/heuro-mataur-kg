@@ -1,0 +1,31 @@
+[
+  {
+    "dataset": "nasa_power",
+    "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+    "raw_file": "nasa_power_mataur_raw.json",
+    "status": "verified"
+  },
+  {
+    "dataset": "openstreetmap_overpass",
+    "source_url": "https://overpass-api.de/api/interpreter",
+    "raw_file": "overpass_mataur_raw.json",
+    "status": "estimated_deterministic_fallback"
+  },
+  {
+    "dataset": "up_bhulekh_geodashboard",
+    "source_url": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732",
+    "raw_file": "bhulekh_798_raw.json",
+    "status": "verified"
+  },
+  {
+    "dataset": "up_bhulekh_parcel",
+    "source_url": "https://upbhulekh.gov.in/#/udran_khatauni",
+    "raw_file": "bhulekh_798_raw.json",
+    "status": "verified"
+  },
+  {
+    "dataset": "eo_reference",
+    "raw_file": "eo_reference.json",
+    "status": "reference_metadata"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "source": "UP Bhulekh / BhuNaksha / GeoDashboard",
+  "status": "verified",
+  "official_urls": {
+    "bhulekh": "https://upbhulekh.gov.in/",
+    "bhunaksha": "https://upbhunaksha.gov.in/",
+    "geodashboard": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732"
+  },
+  "administrative_hierarchy": {
+    "state_code": "09",
+    "district_code": "138",
+    "tehsil_code": "00732",
+    "village_code": "118661",
+    "village_name": "Mataur",
+    "village_name_devanagari": "मटौर",
+    "gram_panchayat": "Mataur",
+    "block": "Daurala",
+    "district": "Meerut",
+    "tehsil": "Sardhana"
+  },
+  "geodashboard_record": {
+    "source_url": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732",
+    "retrieved_at": "2026-12-14",
+    "status": "verified",
+    "row_number": 96,
+    "village_name_devanagari": "मटौर",
+    "village_code": "118661",
+    "metrics": {
+      "revenue_village": 1,
+      "village_khatauni": 1,
+      "scannable_village": 1,
+      "scanned_village": 1,
+      "verified_village": 1,
+      "linked_village_bhunaksha": 1,
+      "geo_reference_village": 1,
+      "remaining_village": 0,
+      "scannable_mapsheet": 1,
+      "scanned_mapsheet": 1,
+      "verified_mapsheet": 1,
+      "linked_mapsheet_bhunaksha": 1,
+      "geo_reference_mapsheet": 1,
+      "remaining_mapsheet": 0
+    },
+    "interpretation": "Village-level dashboard counts; parcel details below are from the separate Khatauni record."
+  },
+  "khatauni_record": {
+    "source_url": "https://upbhulekh.gov.in/#/udran_khatauni",
+    "record_type": "public_uncertified_copy",
+    "retrieved_at": "2026-12-14",
+    "displayed_record_timestamp": "14/December/2026 04:37:37 PM",
+    "agricultural_year": "1429-1434",
+    "period": "2026-07-01 to 2027-06-30",
+    "status": "verified"
+  },
+  "parcel": {
+    "khasra": "798",
+    "owner_name": null,
+    "owner_representation": "multiple_recorded_holders",
+    "owner_names": [
+      "अंकित चौहान",
+      "अजीत सिंह",
+      "अवंतिका",
+      "चौहल सिंह",
+      "जबर सिहं",
+      "दीपाक्षी चौहान",
+      "पुष्पेन्दर",
+      "भूप सिहं",
+      "रण सिहं",
+      "राजीव कुमार",
+      "विरेन्द्र कुमार चौहान",
+      "वेदांत",
+      "श्रीमति अनुराधा चौहान",
+      "श्रीमति ब्रजबाला",
+      "श्रीमति शान्ति देवी",
+      "संजीव चौहान"
+    ],
+    "unique_gata_code": "1186610798000012",
+    "khata_number": "00155",
+    "parcel_area": 0.025,
+    "parcel_area_unit": "hectares",
+    "status": "verified",
+    "source_url": "https://upbhulekh.gov.in/#/udran_khatauni",
+    "record_type": "public_uncertified_copy",
+    "retrieved_at": "2026-12-14"
+  },
+  "pending_fields": {},
+  "integrity_note": "Values were transcribed from the official public Khatauni page, labeled as an uncertified copy. Only holder names were retained; guardian, address, caste, age, Aadhaar, and PAN details were not copied."
+}
+

@@ -1,0 +1,522 @@
+@prefix : <https://heuro.example/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://heuro.example/data/mataur/infrastructure/0> a :ReferenceFeature ;
+    :latitude 29.137756 ;
+    :longitude 77.71622 ;
+    :name "NH-58 / NH-334" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "estimated" .
+
+<https://heuro.example/data/mataur/infrastructure/1> a :ReferenceFeature ;
+    :latitude 29.137756 ;
+    :longitude 77.71622 ;
+    :name "Daurala Railway Station (DRLA)" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "estimated" .
+
+<https://heuro.example/data/mataur/infrastructure/2> a :ReferenceFeature ;
+    :latitude 29.137756 ;
+    :longitude 77.71622 ;
+    :name "Mataur Canal / Daurala Distributary" ;
+    :nearVillage <https://heuro.example/data/mataur/village/118661> ;
+    :provenanceStatus "estimated" .
+
+<https://heuro.example/data/mataur/parcel/798> a :Parcel ;
+    :area 0.025 ;
+    :areaUnit "hectares" ;
+    :belongsToVillage <https://heuro.example/data/mataur/village/118661> ;
+    :hasRecordedLandholder <https://heuro.example/data/mataur/landholder/798/1>,
+        <https://heuro.example/data/mataur/landholder/798/10>,
+        <https://heuro.example/data/mataur/landholder/798/11>,
+        <https://heuro.example/data/mataur/landholder/798/12>,
+        <https://heuro.example/data/mataur/landholder/798/13>,
+        <https://heuro.example/data/mataur/landholder/798/14>,
+        <https://heuro.example/data/mataur/landholder/798/15>,
+        <https://heuro.example/data/mataur/landholder/798/16>,
+        <https://heuro.example/data/mataur/landholder/798/2>,
+        <https://heuro.example/data/mataur/landholder/798/3>,
+        <https://heuro.example/data/mataur/landholder/798/4>,
+        <https://heuro.example/data/mataur/landholder/798/5>,
+        <https://heuro.example/data/mataur/landholder/798/6>,
+        <https://heuro.example/data/mataur/landholder/798/7>,
+        <https://heuro.example/data/mataur/landholder/798/8>,
+        <https://heuro.example/data/mataur/landholder/798/9> ;
+    :khasra "798" ;
+    :khataNumber "00155" ;
+    :provenanceStatus "verified" ;
+    :recordType "public_uncertified_copy" ;
+    :uniqueGataCode "1186610798000012" .
+
+<https://heuro.example/data/mataur/provenance/0> a :ProvenanceRecord ;
+    :dataset "nasa_power" ;
+    :provenanceStatus "verified" ;
+    :rawFile "nasa_power_mataur_raw.json" ;
+    :sourceUrl "https://power.larc.nasa.gov/api/temporal/daily/point" .
+
+<https://heuro.example/data/mataur/provenance/1> a :ProvenanceRecord ;
+    :dataset "openstreetmap_overpass" ;
+    :provenanceStatus "estimated_deterministic_fallback" ;
+    :rawFile "overpass_mataur_raw.json" ;
+    :sourceUrl "https://overpass-api.de/api/interpreter" .
+
+<https://heuro.example/data/mataur/provenance/2> a :ProvenanceRecord ;
+    :dataset "up_bhulekh_geodashboard" ;
+    :provenanceStatus "verified" ;
+    :rawFile "bhulekh_798_raw.json" ;
+    :sourceUrl "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732" .
+
+<https://heuro.example/data/mataur/provenance/3> a :ProvenanceRecord ;
+    :dataset "up_bhulekh_parcel" ;
+    :provenanceStatus "verified" ;
+    :rawFile "bhulekh_798_raw.json" ;
+    :sourceUrl "https://upbhulekh.gov.in/#/udran_khatauni" .
+
+<https://heuro.example/data/mataur/provenance/4> a :ProvenanceRecord ;
+    :dataset "eo_reference" ;
+    :provenanceStatus "reference_metadata" ;
+    :rawFile "eo_reference.json" .
+
+<https://heuro.example/data/mataur/weather/2026-10-01> a :WeatherObservation ;
+    :date "2026-10-01"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 19.67 ;
+    :temperature2mC 25.38 .
+
+<https://heuro.example/data/mataur/weather/2026-10-02> a :WeatherObservation ;
+    :date "2026-10-02"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 19.52 ;
+    :temperature2mC 25.49 .
+
+<https://heuro.example/data/mataur/weather/2026-10-03> a :WeatherObservation ;
+    :date "2026-10-03"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 19.25 ;
+    :temperature2mC 25.79 .
+
+<https://heuro.example/data/mataur/weather/2026-10-04> a :WeatherObservation ;
+    :date "2026-10-04"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 19.04 ;
+    :temperature2mC 25.5 .
+
+<https://heuro.example/data/mataur/weather/2026-10-05> a :WeatherObservation ;
+    :date "2026-10-05"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.04 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 18.61 ;
+    :temperature2mC 25.65 .
+
+<https://heuro.example/data/mataur/weather/2026-10-06> a :WeatherObservation ;
+    :date "2026-10-06"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.19 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 18.08 ;
+    :temperature2mC 25.6 .
+
+<https://heuro.example/data/mataur/weather/2026-10-07> a :WeatherObservation ;
+    :date "2026-10-07"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.46 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.94 ;
+    :temperature2mC 24.9 .
+
+<https://heuro.example/data/mataur/weather/2026-10-08> a :WeatherObservation ;
+    :date "2026-10-08"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.72 ;
+    :temperature2mC 24.55 .
+
+<https://heuro.example/data/mataur/weather/2026-10-09> a :WeatherObservation ;
+    :date "2026-10-09"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 1.62 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 15.32 ;
+    :temperature2mC 24.72 .
+
+<https://heuro.example/data/mataur/weather/2026-10-10> a :WeatherObservation ;
+    :date "2026-10-10"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.04 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.52 ;
+    :temperature2mC 23.5 .
+
+<https://heuro.example/data/mataur/weather/2026-10-11> a :WeatherObservation ;
+    :date "2026-10-11"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 8.09 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 9.29 ;
+    :temperature2mC 23.91 .
+
+<https://heuro.example/data/mataur/weather/2026-10-12> a :WeatherObservation ;
+    :date "2026-10-12"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 7.22 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.62 ;
+    :temperature2mC 24.68 .
+
+<https://heuro.example/data/mataur/weather/2026-10-13> a :WeatherObservation ;
+    :date "2026-10-13"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.66 ;
+    :temperature2mC 25.25 .
+
+<https://heuro.example/data/mataur/weather/2026-10-14> a :WeatherObservation ;
+    :date "2026-10-14"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.13 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.14 ;
+    :temperature2mC 24.71 .
+
+<https://heuro.example/data/mataur/weather/2026-10-15> a :WeatherObservation ;
+    :date "2026-10-15"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 8.03 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 4.74 ;
+    :temperature2mC 23.51 .
+
+<https://heuro.example/data/mataur/weather/2026-10-16> a :WeatherObservation ;
+    :date "2026-10-16"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 3.2 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.18 ;
+    :temperature2mC 22.58 .
+
+<https://heuro.example/data/mataur/weather/2026-10-17> a :WeatherObservation ;
+    :date "2026-10-17"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.38 ;
+    :temperature2mC 24.04 .
+
+<https://heuro.example/data/mataur/weather/2026-10-18> a :WeatherObservation ;
+    :date "2026-10-18"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.79 ;
+    :temperature2mC 23.44 .
+
+<https://heuro.example/data/mataur/weather/2026-10-19> a :WeatherObservation ;
+    :date "2026-10-19"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.64 ;
+    :temperature2mC 22.92 .
+
+<https://heuro.example/data/mataur/weather/2026-10-20> a :WeatherObservation ;
+    :date "2026-10-20"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 17.37 ;
+    :temperature2mC 21.77 .
+
+<https://heuro.example/data/mataur/weather/2026-10-21> a :WeatherObservation ;
+    :date "2026-10-21"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.97 ;
+    :temperature2mC 22.59 .
+
+<https://heuro.example/data/mataur/weather/2026-10-22> a :WeatherObservation ;
+    :date "2026-10-22"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.89 ;
+    :temperature2mC 22.64 .
+
+<https://heuro.example/data/mataur/weather/2026-10-23> a :WeatherObservation ;
+    :date "2026-10-23"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.68 ;
+    :temperature2mC 22.36 .
+
+<https://heuro.example/data/mataur/weather/2026-10-24> a :WeatherObservation ;
+    :date "2026-10-24"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.2 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.33 ;
+    :temperature2mC 22.54 .
+
+<https://heuro.example/data/mataur/weather/2026-10-25> a :WeatherObservation ;
+    :date "2026-10-25"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.15 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.32 ;
+    :temperature2mC 21.91 .
+
+<https://heuro.example/data/mataur/weather/2026-10-26> a :WeatherObservation ;
+    :date "2026-10-26"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.57 ;
+    :temperature2mC 21.39 .
+
+<https://heuro.example/data/mataur/weather/2026-10-27> a :WeatherObservation ;
+    :date "2026-10-27"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.0 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.42 ;
+    :temperature2mC 21.75 .
+
+<https://heuro.example/data/mataur/weather/2026-10-28> a :WeatherObservation ;
+    :date "2026-10-28"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.06 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 16.31 ;
+    :temperature2mC 22.52 .
+
+<https://heuro.example/data/mataur/weather/2026-10-29> a :WeatherObservation ;
+    :date "2026-10-29"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 28.33 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 2.91 ;
+    :temperature2mC 20.91 .
+
+<https://heuro.example/data/mataur/weather/2026-10-30> a :WeatherObservation ;
+    :date "2026-10-30"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.88 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 3.69 ;
+    :temperature2mC 22.15 .
+
+<https://heuro.example/data/mataur/weather/2026-10-31> a :WeatherObservation ;
+    :date "2026-10-31"^^xsd:date ;
+    :observedAtVillage <https://heuro.example/data/mataur/village/118661> ;
+    :precipitationMm 0.12 ;
+    :provenanceStatus "verified" ;
+    :solarRadiationWm2 15.12 ;
+    :temperature2mC 22.47 .
+
+:RailwayLine rdfs:subClassOf :Infrastructure .
+
+:RailwayStation rdfs:subClassOf :Infrastructure .
+
+:Road rdfs:subClassOf :Infrastructure .
+
+:Waterway rdfs:subClassOf :Infrastructure .
+
+:area a owl:DatatypeProperty ;
+    rdfs:domain :Parcel ;
+    rdfs:range xsd:decimal .
+
+:areaUnit a owl:DatatypeProperty ;
+    rdfs:domain :Parcel ;
+    rdfs:range xsd:string .
+
+:belongsToVillage a owl:ObjectProperty ;
+    rdfs:domain :Parcel ;
+    rdfs:range :Village .
+
+:dataset a owl:DatatypeProperty ;
+    rdfs:domain :ProvenanceRecord ;
+    rdfs:range xsd:string .
+
+:date a owl:DatatypeProperty ;
+    rdfs:domain :WeatherObservation ;
+    rdfs:range xsd:date .
+
+:hasRecordedLandholder a owl:ObjectProperty ;
+    rdfs:domain :Parcel ;
+    rdfs:range :Landholder .
+
+:khasra a owl:DatatypeProperty ;
+    rdfs:domain :Parcel ;
+    rdfs:range xsd:string .
+
+:khataNumber a owl:DatatypeProperty ;
+    rdfs:domain :Parcel ;
+    rdfs:range xsd:string .
+
+:latitude a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+:lgdCode a owl:DatatypeProperty ;
+    rdfs:domain :Village ;
+    rdfs:range xsd:string .
+
+:longitude a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+:name a owl:DatatypeProperty ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:string .
+
+:nameDevanagari a owl:DatatypeProperty ;
+    rdfs:domain :Village ;
+    rdfs:range xsd:string .
+
+:nearVillage a owl:ObjectProperty ;
+    rdfs:domain :Infrastructure ;
+    rdfs:range :Village .
+
+:observedAtVillage a owl:ObjectProperty ;
+    rdfs:domain :WeatherObservation ;
+    rdfs:range :Village .
+
+:ownerName a owl:DatatypeProperty ;
+    rdfs:domain :Landholder ;
+    rdfs:range xsd:string .
+
+:precipitationMm a owl:DatatypeProperty ;
+    rdfs:domain :WeatherObservation ;
+    rdfs:range xsd:decimal .
+
+:provenanceStatus a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+:rawFile a owl:DatatypeProperty ;
+    rdfs:domain :ProvenanceRecord ;
+    rdfs:range xsd:string .
+
+:recordType a owl:DatatypeProperty ;
+    rdfs:domain :Parcel ;
+    rdfs:range xsd:string .
+
+:recordedAreaHectares a owl:DatatypeProperty ;
+    rdfs:domain :Village ;
+    rdfs:range xsd:decimal .
+
+:ref a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+:solarRadiationWm2 a owl:DatatypeProperty ;
+    rdfs:domain :WeatherObservation ;
+    rdfs:range xsd:decimal .
+
+:sourceUrl a owl:DatatypeProperty ;
+    rdfs:domain :ProvenanceRecord ;
+    rdfs:range xsd:string .
+
+:temperature2mC a owl:DatatypeProperty ;
+    rdfs:domain :WeatherObservation ;
+    rdfs:range xsd:decimal .
+
+:uniqueGataCode a owl:DatatypeProperty ;
+    rdfs:domain :Parcel ;
+    rdfs:range xsd:string .
+
+<https://heuro.example/data/mataur/landholder/798/1> a :Landholder ;
+    :ownerName "अंकित चौहान" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/10> a :Landholder ;
+    :ownerName "राजीव कुमार" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/11> a :Landholder ;
+    :ownerName "विरेन्द्र कुमार चौहान" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/12> a :Landholder ;
+    :ownerName "वेदांत" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/13> a :Landholder ;
+    :ownerName "श्रीमति अनुराधा चौहान" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/14> a :Landholder ;
+    :ownerName "श्रीमति ब्रजबाला" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/15> a :Landholder ;
+    :ownerName "श्रीमति शान्ति देवी" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/16> a :Landholder ;
+    :ownerName "संजीव चौहान" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/2> a :Landholder ;
+    :ownerName "अजीत सिंह" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/3> a :Landholder ;
+    :ownerName "अवंतिका" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/4> a :Landholder ;
+    :ownerName "चौहल सिंह" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/5> a :Landholder ;
+    :ownerName "जबर सिहं" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/6> a :Landholder ;
+    :ownerName "दीपाक्षी चौहान" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/7> a :Landholder ;
+    :ownerName "पुष्पेन्दर" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/8> a :Landholder ;
+    :ownerName "भूप सिहं" ;
+    :provenanceStatus "verified" .
+
+<https://heuro.example/data/mataur/landholder/798/9> a :Landholder ;
+    :ownerName "रण सिहं" ;
+    :provenanceStatus "verified" .
+
+:Infrastructure a owl:Class .
+
+:Village a owl:Class .
+
+:ProvenanceRecord a owl:Class .
+
+:Parcel a owl:Class .
+
+:Landholder a owl:Class .
+
+<https://heuro.example/data/mataur/village/118661> a :Village ;
+    :latitude 29.137756 ;
+    :lgdCode "118661" ;
+    :longitude 77.71622 ;
+    :name "Mataur" ;
+    :nameDevanagari "मटौर" ;
+    :provenanceStatus "verified" ;
+    :recordedAreaHectares 489.94 .
+
+:WeatherObservation a owl:Class .
+
